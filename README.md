@@ -17,9 +17,9 @@
 | TRIG | GPIO 2（PF_7） |
 | ECHO | GPIO 1（PF_6），訊號須為 3.3 V |
 | GND | GND，共地 |
-| VCC | 依模組規格選 3.3 V 或 5 V |
+| VCC | VDD33（3.3 V） |
 
-標準 5 V 版本的 ECHO 用 1 kΩ 串到 GPIO 1，GPIO 1 再用 2 kΩ 接 GND。5 V 電源與開發板需共地。確認模組支援 3.3 V 供電且 ECHO 也是 3.3 V 時，可讓 ECHO 直接接 GPIO。
+使用支援 3.3 V 供電且 ECHO 輸出為 3.3 V 的模組。確認規格後，將 ECHO 直接接到 GPIO 1，模組與開發板的 GND 共地。
 
 ## 執行
 
